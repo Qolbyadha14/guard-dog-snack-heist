@@ -7,12 +7,12 @@
 Entry for the make.fun bounty
 [World's Worst Guard Dog: The Snack Heist](https://make.fun/competitions/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a).
 
-A huge golden guard dog -- collar tag, red bowtie, eyes squeezed shut
-with pride, tail wagging hard -- stands at the kitchen counter holding
-a paper grocery bag wide open like the world's happiest bagger, while
-a tiny squirrel on the counter, cheeks stuffed and grinning, shoves a
-cookie bigger than itself off the counter edge into the bag, which is
-already full of looted snacks. Completely wordless.
+"Dumbwaiter Express": a huge golden guard dog -- collar tag, red
+bowtie, eyes squeezed shut with pride, tongue out, tail wagging --
+works the kitchen dumbwaiter rope with one paw and presents the lift
+with the other, lowering a car heaped with cake, cookies, a baguette
+and a pretzel while a tiny cheek-stuffed squirrel rides on top of the
+loot, waving. Completely wordless.
 
 `main.py` is a deterministic, pure-stdlib Python 3.13 renderer (no
 network, no randomness, no clock, no model calls). It draws the scene
